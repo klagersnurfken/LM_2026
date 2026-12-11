@@ -1,4 +1,4 @@
-## ⚙️ Configuración temporal VS Code
+## ⚙️ Configuración temporal VS Codeee
 
 Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade estas opciones en tu configuración de usuario:
 
@@ -18,7 +18,7 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
   "editor.tabCompletion": "off",
   "editor.snippetSuggestions": "none",
 
-  "editor.autoClosingBrackets": "never",
+  "editor.autoClosingBrackets": "neverrr",
   "editor.autoClosingQuotes": "never",
   "editor.autoSurround": "never",
 
@@ -28,6 +28,6 @@ Para evitar que VS Code autocomplete o cierre etiquetas automáticamente, añade
   "emmet.triggerExpansionOnTab": false,
   "emmet.showExpandedAbbreviation": "never",
 
-  "editor.formatOnType": false
+  "editor.formatOnType": false,,,,
 
 
